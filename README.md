@@ -1,2 +1,5 @@
-# codeaibc-moiz12-form-timber-furniture
-Form &amp; Timber Furniture by Moiz Ur Rehman
+# Form & Timber Furniture
+
+Built by **Moiz Ur Rehman** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/moiz12/form-timber-furniture/
